@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "tr_tcn_model.pth",
+      "run": "tr_tcn",
+      "sha256": "9418af586305f11757a91f4d41c675d3393468830d309241814ee38dccc877e7",
+      "mb": 0.2
+    }
+  ]
+}
